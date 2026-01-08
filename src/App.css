@@ -1,38 +1,66 @@
-.App {
-  text-align: center;
-}
+const styles = {
+  container: {
+    minHeight: "100vh",
+    background: "linear-gradient(to right, #74ebd5, #acb6e5)",
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    paddingTop: "40px",
+    fontFamily: "Arial",
+  },
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+  title: {
+    color: "#fff",
+    marginBottom: "20px",
+  },
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+  searchBox: {
+    display: "flex",
+    gap: "10px",
+    marginBottom: "20px",
+  },
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+  input: {
+    padding: "10px",
+    borderRadius: "6px",
+    border: "none",
+    width: "200px",
+  },
 
-.App-link {
-  color: #61dafb;
-}
+  button: {
+    padding: "10px 15px",
+    borderRadius: "6px",
+    border: "none",
+    backgroundColor: "#1e3c72",
+    color: "#fff",
+    cursor: "pointer",
+  },
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+  error: {
+    color: "red",
+    fontWeight: "bold",
+  },
+
+  card: {
+    backgroundColor: "#ffffff",
+    padding: "25px",
+    borderRadius: "12px",
+    width: "350px",
+    boxShadow: "0px 10px 20px rgba(0,0,0,0.2)",
+    textAlign: "center",
+  },
+
+  temp: {
+    fontSize: "40px",
+    fontWeight: "bold",
+    color: "#1e3c72",
+  },
+
+  grid: {
+    display: "grid",
+    gridTemplateColumns: "1fr 1fr",
+    gap: "10px",
+    marginTop: "10px",
+    textAlign: "left",
+  },
+};
